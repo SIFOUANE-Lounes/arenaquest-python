@@ -1,0 +1,40 @@
+<div class="contact-card" [class.favorite]="isFavorite">
+  <img class="contact-photo" [src]="profileImageUrl" [alt]="profileImageAlt">
+  <div class="contact-details">
+    <h3>{{ name }}</h3>
+    <p class="role">{{ role }}</p>
+    <p><strong>Email :</strong> {{ email }}</p>
+    <p><strong>Ville :</strong> {{ city }}</p>
+    <p><strong>Date d'ajout :</strong> {{ addedDate | date: 'longDate' }}</p>
+    <p><strong>Statut :</strong> {{ formattedStatus }}</p>
+    <p class="notes">{{ notes }}</p>
+    <button type="button" (click)="toggleFavorite()">
+      {{ isFavorite ? 'Retirer des favoris' : 'Ajouter aux favoris' }}
+    </button>
+  </div>
+</div>
+
+<div class="contact-editor">
+  <h4>Modifier les informations</h4>
+  <label>
+    Nom
+    <input [(ngModel)]="name" placeholder="Nom du contact">
+  </label>
+  <label>
+    Poste
+    <input [(ngModel)]="role" placeholder="Poste occupé">
+  </label>
+  <label>
+    Email
+    <input [(ngModel)]="email" placeholder="Email professionnel">
+  </label>
+  <label>
+    Ville
+    <input [(ngModel)]="city" placeholder="Ville">
+  </label>
+  <label>
+    Notes
+    <textarea [(ngModel)]="notes" placeholder="Notes"></textarea>
+  </label>
+  <p class="live-preview">Aperçu : {{ name }} – {{ role }} ({{ email }})</p>
+</div>
