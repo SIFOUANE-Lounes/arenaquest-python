@@ -1,0 +1,98 @@
+.contact-card {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.contact-card.favorite {
+  box-shadow: 0 12px 24px rgba(25, 118, 210, 0.25);
+  transform: translateY(-4px);
+}
+
+.contact-photo {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(25, 118, 210, 0.3);
+}
+
+.contact-details {
+  flex: 1;
+}
+
+.contact-details h3 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.contact-details .role {
+  margin: 0.2rem 0 0.75rem;
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.contact-details p {
+  margin: 0.25rem 0;
+}
+
+.notes {
+  margin-top: 0.75rem;
+  font-style: italic;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 999px;
+  background-color: #1976d2;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+.contact-editor {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px dashed rgba(25, 118, 210, 0.4);
+  background-color: rgba(25, 118, 210, 0.04);
+}
+
+.contact-editor label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.95rem;
+  color: #0d47a1;
+}
+
+.contact-editor input,
+.contact-editor textarea {
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid rgba(13, 71, 161, 0.3);
+  font-size: 0.95rem;
+}
+
+.contact-editor textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.live-preview {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  color: #424242;
+}
